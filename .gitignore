@@ -1,0 +1,31 @@
+# Arquivos gerados pelo build e cache do Gradle
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+
+# Arquivos de assinatura / keystore (não subir para repositório público)
+*.jks
+*.keystore
+
+# Logs e arquivos temporários do Android Studio / sistema
+*.log
+*.tmp
+*.bak
+*.swp
+*~
+build/
+.gradle/
+local.properties
+.idea/
+*.iml
